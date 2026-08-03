@@ -150,3 +150,88 @@ ul li strong {
     border-radius: 4px;
     font-weight: bold;
 }
+/* Style des sections */
+.features-section, .testimonials-section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+/* Grille du Sommaire */
+.features-grid, .testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  background-color: #1a2238;
+  border: 1px solid #2a3558;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  color: #60a5fa;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Cartes de témoignages */
+.testimonial-card {
+  background-color: #111827;
+  border-left: 4px solid #2563eb;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.stars {
+  margin-bottom: 10px;
+}
+
+.quote {
+  font-style: italic;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.author {
+  font-weight: bold;
+  color: #94a3b8;
+  text-align: right;
+}
+
+/* Bouton principal */
+.cta-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
+    }
